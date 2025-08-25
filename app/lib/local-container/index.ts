@@ -6,6 +6,8 @@ export { LocalWebContainerShim } from './local-webcontainer-shim';
 export { LocalProjectManager } from './project-manager';
 export { LocalFileSystemBridge } from './file-system-bridge';
 export { LocalProcessManager } from './process-manager';
+export { LocalPortManager } from './port-manager';
+export { LocalServerDetector } from './server-detector';
 
 // Re-export types for external use
 export type {
