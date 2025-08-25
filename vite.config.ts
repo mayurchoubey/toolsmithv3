@@ -73,6 +73,16 @@ const gitInfo = getGitInfo();
 
 export default defineConfig((config) => {
   return {
+    server: {
+      allowedHosts: [
+        'localhost',
+        '127.0.0.1',
+        '68b969890ebe.ngrok-free.app',
+        '.ngrok-free.app',
+        '.ngrok.io'
+      ],
+      host: true
+    },
     define: {
       __COMMIT_HASH: JSON.stringify(gitInfo.commitHash),
       __GIT_BRANCH: JSON.stringify(gitInfo.branch),
